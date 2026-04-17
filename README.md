@@ -1,0 +1,2 @@
+# CalendarNote
+集成了日历加上便签加上TODO的软件，使用python＋flask实现浏览器中即开即用
